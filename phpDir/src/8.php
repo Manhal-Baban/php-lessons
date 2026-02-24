@@ -26,6 +26,11 @@
 		Step 4 - echo the variable
 
 	*/
+
+	$textToEncrypt = "Goodbye World";
+	$salt = "zT9XZuYn89m";
+	$encryptedText = crypt($textToEncrypt, $salt);
+	echo $encryptedText;
 	
 	?>
 
